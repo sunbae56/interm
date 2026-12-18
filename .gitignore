@@ -1,3 +1,7 @@
 data/
 .env
 .venv
+test.py
+extract.py
+chunk.py
+select_docs.py
